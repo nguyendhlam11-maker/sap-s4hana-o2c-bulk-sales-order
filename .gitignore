@@ -1,0 +1,8 @@
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+# Never commit system logins or exported data with real customer info
+*.sap
+*.SAPGUI
